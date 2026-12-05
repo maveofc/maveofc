@@ -1,9 +1,11 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0088A8,100:0B4EAD&height=250&section=header&text=Ravi%20Kumar%20Sharma&fontSize=70&fontColor=FFFFFF&animation=twinkling" alt="Ravi Kumar Sharma profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0088A8,100:0B4EAD&height=220&section=header&text=Ravi%20Kr.%20Sharma&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20AI%2FML%20Engineer&descAlignY=58&descSize=20" width="100%" alt="header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Developer;Data+Science+Enthusiast;Machine+Learning+Enthusiast;Always+Learning+Something+New" alt="Software Developer · Data Science Enthusiast · Machine Learning Enthusiast · Always Learning Something New" />
+  <a href="https://github.com/maveofc">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&lines=Aspiring+AI%2FML+Engineer;Python+%7C+NumPy+%7C+pandas+%7C+scikit-learn;Machine+Learning+%7C+NLP+%7C+Data+Analysis;FastAPI+%7C+MySQL+%7C+PostgreSQL" alt="Aspiring AI/ML Engineer · Python, NumPy, pandas, scikit-learn · Machine Learning, NLP, Data Analysis · FastAPI, MySQL, PostgreSQL" />
+  </a>
 </p>
 
 <p align="center">
