@@ -1,0 +1,9 @@
+# Keep the profile README, ignore rules, and contribution snake workflow.
+/*
+!/README.md
+!/.gitignore
+!/.github/
+/.github/*
+!/.github/workflows/
+/.github/workflows/*
+!/.github/workflows/snake.yml
