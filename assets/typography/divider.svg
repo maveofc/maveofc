@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="2" viewBox="0 0 1280 2">
+  <defs>
+    <linearGradient id="rule">
+      <stop stop-color="#3b82f6" />
+      <stop offset="1" stop-color="#3b82f6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="2" fill="url(#rule)" />
+</svg>

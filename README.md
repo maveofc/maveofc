@@ -1,10 +1,27 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=Ravi%20Kumar%20Sharma&fontSize=70&animation=twinkling" alt="Ravi Kumar Sharma profile header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0088A8,100:0B4EAD&height=250&section=header&text=Ravi%20Kumar%20Sharma&fontSize=70&fontColor=FFFFFF&animation=twinkling" alt="Ravi Kumar Sharma profile header" />
 </p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Developer;Data+Science+Enthusiast;Machine+Learning+Enthusiast;Always+Learning+Something+New" alt="Software Developer · Data Science Enthusiast · Machine Learning Enthusiast · Always Learning Something New" />
 </p>
+
+<!-- Replace the # placeholders with your social links. -->
+<p align="center">
+  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+  <a href="#"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+</p>
+
+<img src="assets/typography/divider.svg" width="100%" alt="" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/tech-stack.svg" />
+  <img src="assets/typography/light/tech-stack.svg" width="100%" alt="Tech Stack" />
+</picture>
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 <br><br>
@@ -25,9 +42,13 @@
 
 <br clear="both" />
 
-## 💻 Tech Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/tech-stack.svg" />
+  <img src="assets/typography/light/tech-stack.svg" width="100%" alt="Tech Stack" />
+</picture>
 
 ### 🖥️ Languages
+
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
@@ -37,11 +58,13 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### 🗄️ Databases
+
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Oracle SQL](https://img.shields.io/badge/Oracle_SQL-F80000?style=for-the-badge)
 
 ### 🤖 Data Science and Machine Learning
+
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
@@ -49,9 +72,11 @@
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 
 ### ⚙️ Backend
+
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### 🧰 Developer Tools
+
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -60,11 +85,10 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
 
----
-
-## 🐍 Building in Public
-
-My GitHub contributions, refreshed daily by GitHub Actions.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/activity.svg" />
+  <img src="assets/typography/light/activity.svg" width="100%" alt="Building in Public — updated daily by GitHub Actions" />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/maveofc/maveofc/output/snake-dark.svg" />
@@ -72,8 +96,8 @@ My GitHub contributions, refreshed daily by GitHub Actions.
   <img src="https://raw.githubusercontent.com/maveofc/maveofc/output/snake-light.svg" width="100%" alt="Animated blue snake eating maveofc's GitHub contribution graph" />
 </picture>
 
----
+<img src="assets/typography/divider.svg" width="100%" alt="" />
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&width=100" alt="Profile footer wave"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0088A8,100:0B4EAD&height=100&section=footer&width=100" alt="Profile footer wave"/>
 </p>
