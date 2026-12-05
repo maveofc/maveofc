@@ -1,15 +1,2 @@
-# Keep the profile README, typography assets, generator, and snake workflow.
-/*
-!/README.md
-!/.gitignore
-!/.github/
-/.github/*
-!/.github/workflows/
-/.github/workflows/*
-!/.github/workflows/snake.yml
-!/assets/
-/assets/*
-!/assets/typography/
-!/scripts/
-/scripts/*
-!/scripts/build-profile-typography.mjs
+*.log
+*.tmp

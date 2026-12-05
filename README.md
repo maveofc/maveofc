@@ -6,22 +6,16 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Software+Developer;Data+Science+Enthusiast;Machine+Learning+Enthusiast;Always+Learning+Something+New" alt="Software Developer · Data Science Enthusiast · Machine Learning Enthusiast · Always Learning Something New" />
 </p>
 
-<!-- Replace the # placeholders with your social links. -->
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
+  <a href="https://www.linkedin.com/in/maveofc"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/mave_ofc"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.instagram.com/mave_ofc"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.facebook.com/share/1AE3u2Bwzd/"><img src="https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://www.reddit.com/u/mave_ofc"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+  <a href="mailto:ravi1401516@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </p>
 
-<img src="assets/typography/divider.svg" width="100%" alt="" />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/tech-stack.svg" />
-  <img src="assets/typography/light/tech-stack.svg" width="100%" alt="Tech Stack" />
-</picture>
+<img src="assets/divider.svg" width="100%" alt="" />
 
 <img align="right" alt="Coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 <br><br>
@@ -30,21 +24,21 @@
 
 - 🌱 I’m currently learning **Machine Learning**
 
-- 👨‍💻 All of my projects are available at [supun's workspace](http://supun.blannk.life)
+- 👨‍💻 All of my projects are available at **GitHub**
 
 - 💬 Ask me about **Python, NLP, EDA and ML**
 
 - 📫 How to reach me **ravi1401516@gmail.com**
 
-- 📄 Know about my experiences [my experiences](http://supun.blank.life/#resume)
+- 📄 Know about my experiences
 
 - ⚡ Fun fact **I love gaming**
 
 <br clear="both" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/tech-stack.svg" />
-  <img src="assets/typography/light/tech-stack.svg" width="100%" alt="Tech Stack" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/tech-stack.svg" />
+  <img src="assets/light/tech-stack.svg" width="100%" alt="Tech Stack" />
 </picture>
 
 ### 🖥️ Languages
@@ -85,9 +79,11 @@
 ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge)
 
+<br>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/typography/dark/activity.svg" />
-  <img src="assets/typography/light/activity.svg" width="100%" alt="Building in Public — updated daily by GitHub Actions" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark/activity.svg" />
+  <img src="assets/light/activity.svg" width="100%" alt="Building in Public — updated daily by GitHub Actions" />
 </picture>
 
 <picture>
@@ -96,7 +92,20 @@
   <img src="https://raw.githubusercontent.com/maveofc/maveofc/output/snake-light.svg" width="100%" alt="Animated blue snake eating maveofc's GitHub contribution graph" />
 </picture>
 
-<img src="assets/typography/divider.svg" width="100%" alt="" />
+<br>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/dark/connect.svg" />
+    <img src="assets/light/connect.svg" width="100%" alt="03 / CONNECT — Let’s Connect" />
+  </picture>
+</p>
+
+Have a project idea, a question, or want to collaborate on AI/ML? Feel free to reach out—I'd love to connect!
+
+<p align="center">
+  <a href="mailto:ravi1401516@gmail.com"><img src="https://img.shields.io/badge/Email-ravi1401516%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=555555" alt="Email Ravi at ravi1401516@gmail.com" /></a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0088A8,100:0B4EAD&height=100&section=footer&width=100" alt="Profile footer wave"/>
